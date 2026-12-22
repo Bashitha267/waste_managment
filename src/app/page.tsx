@@ -17,27 +17,22 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-forest text-white">
-        <p aria-hidden="true" className="pointer-events-none absolute -bottom-[0.2em] left-0 -z-10 font-display text-[14.5vw] leading-none font-semibold whitespace-nowrap text-white/5">
-          RESPONSIBLE
-        </p>
-        <div className="wrap grid min-h-[calc(100svh-4.5rem)] max-w-7xl items-center gap-10 py-12 lg:grid-cols-[1.15fr_1fr]">
-          <div>
-            <p className="eyebrow text-mint">Waste management in Sri Lanka</p>
-            <h1 className="mt-5 text-4xl leading-tight font-semibold sm:text-5xl xl:text-6xl">
-              Building a Cleaner Future, <span className="text-mint">One Responsible Action</span> at a Time.
-            </h1>
-            <p className="mt-6 max-w-xl text-lg text-white/85">
-              We provide reliable waste collection and responsible waste management solutions for healthcare, industrial and commercial organisations. Together with our customers and authorised partners, we work towards safer waste practices and a better future for the next generation.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/contact#enquiry" className="btn-light">Request a Collection</Link>
-              <Link href="/services" className="btn-outline">Explore Our Services</Link>
-              <Link href="/sustainability" className="btn-outline">Our Commitment to Sustainability</Link>
-            </div>
-          </div>
-          <div className="mx-auto w-full max-w-lg overflow-hidden rounded-tl-[45%] rounded-br-[45%] rounded-tr-2xl rounded-bl-2xl ring-8 ring-leaf/40">
-            <Image src="/images/hero.svg" alt="Illustration of a waste collection vehicle and team member in a green city" width={900} height={1000} preload className="aspect-9/10 max-h-[70svh] w-full object-cover" />
+      <section className="relative isolate flex min-h-[calc(100svh-4.5rem)] items-center justify-center overflow-hidden bg-forest text-white">
+        {/* Placeholder background: replace with a company photograph (see README). */}
+        <Image src="/images/hero-bg.svg" alt="" fill preload sizes="100vw" className="-z-20 object-cover object-bottom" />
+        <div className="absolute inset-0 -z-10 bg-linear-to-b from-ink/70 via-forest/55 to-forest/10" />
+        <div className="wrap pt-12 pb-44 text-center sm:pb-48">
+          <p className="eyebrow text-mint">Waste management in Sri Lanka</p>
+          <h1 className="mx-auto mt-5 max-w-4xl text-4xl leading-tight font-semibold drop-shadow-md sm:text-5xl lg:text-6xl">
+            Building a Cleaner Future, <span className="text-mint">One Responsible Action</span> at a Time.
+          </h1>
+          <p className="mx-auto mt-6 max-w-2xl text-lg drop-shadow-md">
+            Reliable waste collection and responsible waste management for healthcare, industrial and commercial organisations across Sri Lanka.
+          </p>
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <Link href="/contact#enquiry" className="btn-light">Request a Collection</Link>
+            <Link href="/services" className="btn-outline">Explore Our Services</Link>
+            <Link href="/sustainability" className="btn-outline">Our Commitment to Sustainability</Link>
           </div>
         </div>
       </section>

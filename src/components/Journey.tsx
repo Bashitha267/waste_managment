@@ -3,7 +3,7 @@ import { Reveal } from "./Reveal";
 
 export function Journey() {
   return (
-    <section className="bg-mist py-20" aria-labelledby="journey">
+    <section className="overflow-x-clip bg-mist py-20" aria-labelledby="journey">
       <div className="wrap grid gap-14 lg:grid-cols-2">
         <div>
           <p className="eyebrow text-forest">How we work</p>
