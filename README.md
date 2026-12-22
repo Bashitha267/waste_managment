@@ -16,7 +16,8 @@ npm run build && npm start   # production
 | Company name, contacts, domain | `.env.local` (rebuild after changing) |
 | Services, industries, FAQs, vision, mission | `src/lib/content.ts` |
 | Colours and fonts | `src/app/globals.css`, `src/app/layout.tsx` |
-| Pictures (all are placeholders) | `public/images/` |
+| Pictures (illustrations are placeholders) | `public/images/` |
+| Home hero background | `public/images/hero-bg.jpg`, a [stock photo from Unsplash](https://images.unsplash.com/photo-1566296314736-6eaac1ca0cb9) of the Nine Arch Bridge, used under the [Unsplash License](https://unsplash.com/license) |
 | Logo (placeholder) | `src/components/Logo.tsx`, `src/app/icon.svg` |
 
 ## Before launch

@@ -18,10 +18,10 @@ export default function Home() {
   return (
     <>
       <section className="relative isolate flex min-h-[calc(100svh-4.5rem)] items-center justify-center overflow-hidden bg-forest text-white">
-        {/* Placeholder background: replace with a company photograph (see README). */}
-        <Image src="/images/hero-bg.svg" alt="" fill preload sizes="100vw" className="-z-20 object-cover object-bottom" />
-        <div className="absolute inset-0 -z-10 bg-linear-to-b from-ink/70 via-forest/55 to-forest/10" />
-        <div className="wrap pt-12 pb-44 text-center sm:pb-48">
+        {/* Scenery stock photo (see README). Swap in a company photograph when one is available. */}
+        <Image src="/images/hero-bg.jpg" alt="" fill preload sizes="100vw" className="-z-20 object-cover" />
+        <div className="absolute inset-0 -z-10 bg-linear-to-b from-ink/80 via-forest/65 to-ink/55" />
+        <div className="wrap py-20 text-center">
           <p className="eyebrow text-mint">Waste management in Sri Lanka</p>
           <h1 className="mx-auto mt-5 max-w-4xl text-4xl leading-tight font-semibold drop-shadow-md sm:text-5xl lg:text-6xl">
             Building a Cleaner Future, <span className="text-mint">One Responsible Action</span> at a Time.
